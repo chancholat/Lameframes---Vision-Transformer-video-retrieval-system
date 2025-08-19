@@ -1,0 +1,5 @@
+SAMPLE_DATA_DIR=D:\OneDrive - VNU-HCMUS\2023-2024\ai-challenge\sample_data\keyframes
+SAMPLE_CLIP_FEATURES_DIR=D:\OneDrive - VNU-HCMUS\2023-2024\ai-challenge\sample_data\clip-features-vit-b32-sample
+REAL_DATA_DIR=D:\OneDrive - VNU-HCMUS\2023-2024\ai-challenge\24data\keyframes
+REAL_CLIP_FEATURES_DIR=D:\OneDrive - VNU-HCMUS\2023-2024\ai-challenge\24data\clip-features
+MAP_FRAMES_DIR=D:\ai-challenge\24data\map-keyframes

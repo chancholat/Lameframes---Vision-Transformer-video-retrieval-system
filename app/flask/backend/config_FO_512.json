@@ -1,0 +1,6 @@
+{
+
+  "BRAIN_KEY": "img_sim",
+  "DISTANCE_FIELD": "distance",
+  "MODEL_NAME": "clip-vit-base32-torch"
+} 
