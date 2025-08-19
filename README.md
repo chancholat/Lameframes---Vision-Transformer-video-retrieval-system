@@ -55,7 +55,7 @@ We released the code for LameFrames, which won fourth prize in the [HCMC AI Chal
 The authors do not provide the original and processed data of the HCM AI Challenge 2024 and are not responsible for any usage of this data outside of the contest scope. 
 
 # Other resources
-Check out [Lameframes React app](https://substack.com/home/post/p-145913061?source=queue) the frontend implementation of our system, which servered as the main weapon of our team in HCMC AI Challenge 2024.
+Check out [Lameframes React app](https://substack.com/home/post/p-145913061?source=queue) the frontend implementation of our system which was created by my friend Huynh-Long. This servered as the main weapon of our team in HCMC AI Challenge 2024.
 
 # Acknowledgement
-Thank you, Tuong-Duy Nguyen Dang, Huynh-Long, Phuong-Thuy Le-Nguyen and Hung Khai-Do for joining and completing this amazing project. 
+Thank you, Tuong-Duy Nguyen Dang for extracting and compresing the video keyframes, Huynh-Long for creating the wonderful UI webapp and for extracting ASR information, Phuong-Thuy Le-Nguyen for doing great work to extract OCR inforamtion and implemented various search strategies, and Hung Khai-Do for joining and completing the amazing elestic search and memory-safe embedding loading. 
